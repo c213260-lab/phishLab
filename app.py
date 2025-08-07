@@ -319,13 +319,21 @@ def show_analytics_dashboard():
         st.plotly_chart(timeline_chart, use_container_width=True)
         
         st.subheader("🎯 Attack Vectors")
-        if 'email_subject' in df.columns:
-            vector_data = df['email_subject'].value_counts()
-            pie_chart = px.pie(values=vector_data.values, names=vector_data.index,
-                              title="Most Effective Phishing Templates")
-            st.plotly_chart(pie_chart, use_container_width=True)
+        if 'campaign_id' in df.columns:
+            # Get campaign data to show template types
+            campaigns = load_campaign_data()
+            campaign_dict = {c['id']: c.get('template_type', 'Unknown') for c in campaigns}
+            df['template_type'] = df['campaign_id'].map(campaign_dict).fillna('Unknown')
+            
+            if not df['template_type'].empty:
+                vector_data = df['template_type'].value_counts()
+                pie_chart = px.pie(values=vector_data.values, names=vector_data.index,
+                                  title="Most Effective Phishing Templates")
+                st.plotly_chart(pie_chart, use_container_width=True)
+            else:
+                st.info("No template data available for visualization")
         else:
-            st.info("No email subject data available for visualization")
+            st.info("No campaign data available for visualization")
         
         # Raw data
         st.subheader("📋 Captured Data")
