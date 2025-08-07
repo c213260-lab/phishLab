@@ -24,5 +24,83 @@
     "captures": 1,
     "tunnel_url": null,
     "phishing_link": null
+  },
+  {
+    "id": "54609631-e95d-489f-8c32-b27927ca4998",
+    "name": "Test Campaign Backend",
+    "target_email": "backend@test.com",
+    "template_type": "Google Login",
+    "attack_vector": "Email Phishing",
+    "created_at": "2025-08-07T13:21:14.525254",
+    "status": "created",
+    "clicks": 0,
+    "captures": 0,
+    "tunnel_url": null,
+    "phishing_link": null
+  },
+  {
+    "id": "6f0e3036-9c8c-451f-a7ed-a7d47d5c1c59",
+    "name": "Test Campaign Backend",
+    "target_email": "backend@test.com",
+    "template_type": "Google Login",
+    "attack_vector": "Email Phishing",
+    "created_at": "2025-08-07T13:21:14.526173",
+    "status": "created",
+    "clicks": 0,
+    "captures": 1,
+    "tunnel_url": null,
+    "phishing_link": null
+  },
+  {
+    "id": "814ffe1a-a6be-4958-b7c8-770f29e208c8",
+    "name": "Test Campaign Backend",
+    "target_email": "backend@test.com",
+    "template_type": "Google Login",
+    "attack_vector": "Email Phishing",
+    "created_at": "2025-08-07T13:21:14.527902",
+    "status": "created",
+    "clicks": 0,
+    "captures": 0,
+    "tunnel_url": null,
+    "phishing_link": null
+  },
+  {
+    "id": "e9909b53-c7be-4fc8-8ddb-0784a679f070",
+    "name": "Test Campaign Backend",
+    "target_email": "backend@test.com",
+    "template_type": "Google Login",
+    "attack_vector": "Email Phishing",
+    "created_at": "2025-08-07T13:21:14.528381",
+    "status": "created",
+    "clicks": 0,
+    "captures": 1,
+    "tunnel_url": null,
+    "phishing_link": null
+  },
+  {
+    "id": "c986faba-f7b5-46c7-a52a-28f17288969a",
+    "name": "Test Campaign Backend",
+    "target_email": "backend@test.com",
+    "template_type": "Google Login",
+    "attack_vector": "Email Phishing",
+    "created_at": "2025-08-07T13:21:14.529625",
+    "status": "created",
+    "clicks": 0,
+    "captures": 0,
+    "tunnel_url": null,
+    "phishing_link": null
+  },
+  {
+    "id": "0cf18ecc-3457-478a-b907-dc4c2b09c03f",
+    "name": "Test Campaign Backend",
+    "target_email": "backend@test.com",
+    "template_type": "Google Login",
+    "attack_vector": "Email Phishing",
+    "created_at": "2025-08-07T13:21:14.529938",
+    "status": "created",
+    "clicks": 0,
+    "captures": 1,
+    "tunnel_url": null,
+    "phishing_link": null
   }
 ]
