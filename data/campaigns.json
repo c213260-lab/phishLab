@@ -11,5 +11,18 @@
     "captures": 1,
     "tunnel_url": null,
     "phishing_link": null
+  },
+  {
+    "id": "9755df52-c9ae-47e7-a333-e1dfdb121fdd",
+    "name": "Test Campaign",
+    "target_email": "test@example.com",
+    "template_type": "Google Login",
+    "attack_vector": "Email Phishing",
+    "created_at": "2025-08-07T13:18:21.414704",
+    "status": "created",
+    "clicks": 0,
+    "captures": 1,
+    "tunnel_url": null,
+    "phishing_link": null
   }
 ]
